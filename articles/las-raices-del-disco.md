@@ -23,47 +23,47 @@ Una cosa tengo clara: en el primer disco tiene que estar el himno de Forbbings. 
 
 ¿Quieres intentar ponerle melodía? 1, 2, 3...
 
-> Bajo los Montes Cercanos  
-> y el espléndido sol primaveral  
-> comienza la jornada el aldeano  
-> en Forbbings, su ciudad.  
->  
-> Desde el Sendero Fangoso  
-> hasta el castillo real  
-> Qué pueblo tan hermoso,  
-> vivir aquí es sensacional  
->  
-> Voces1: No cavéis, pues no hay tesoros  
-> Voces2: ¡No cavéis!  
-> Voces1: No busquéis en cuevas o fosos  
-> Voces2: ¡No busquéis!  
-> pues la verdadera fortuna  
-> no reside en la negrura  
-> está en nuestros corazones  
-> ¡No hay apuesta más segura!  
-> ¡No hay apuesta más segura!  
->  
-> Los colores vespertinos  
-> anuncian a viva voz  
-> ¡Aldeano saca el vino!  
-> Pues la jornada ya terminó  
->  
-> La luna envuelve el día  
-> con su manto  
-> mientras la oscuridad  
-> va aumentando  
->  
-> Voces1: No cavéis, pues no hay tesoros  
-> Voces2: ¡No cavéis!  
-> Voces1: No busquéis en cuevas o fosos  
-> Voces2: ¡No busquéis!  
-> pues la verdadera fortuna  
-> no reside en la negrura  
-> está en nuestros corazones  
-> ¡No hay apuesta más segura!  
-> ¡No hay apuesta más segura!  
->  
-> Forbbings enciende sus candiles  
+> Bajo los Montes Cercanos 
+> y el espléndido sol primaveral 
+> comienza la jornada el aldeano 
+> en Forbbings, su ciudad. 
+> 
+> Desde el Sendero Fangoso 
+> hasta el castillo real 
+> Qué pueblo tan hermoso, 
+> vivir aquí es sensacional 
+> 
+> Voces1: No cavéis, pues no hay tesoros 
+> Voces2: ¡No cavéis! 
+> Voces1: No busquéis en cuevas o fosos 
+> Voces2: ¡No busquéis! 
+> pues la verdadera fortuna 
+> no reside en la negrura 
+> está en nuestros corazones 
+> ¡No hay apuesta más segura! 
+> ¡No hay apuesta más segura! 
+> 
+> Los colores vespertinos 
+> anuncian a viva voz 
+> ¡Aldeano saca el vino! 
+> Pues la jornada ya terminó 
+> 
+> La luna envuelve el día 
+> con su manto 
+> mientras la oscuridad 
+> va aumentando 
+> 
+> Voces1: No cavéis, pues no hay tesoros 
+> Voces2: ¡No cavéis! 
+> Voces1: No busquéis en cuevas o fosos 
+> Voces2: ¡No busquéis! 
+> pues la verdadera fortuna 
+> no reside en la negrura 
+> está en nuestros corazones 
+> ¡No hay apuesta más segura! 
+> ¡No hay apuesta más segura! 
+> 
+> Forbbings enciende sus candiles 
 > y ya se ha acabado este canto
 
 Y entonces llegó otra pregunta, quizá la más interesante: ¿quién canta? ¿Siempre la misma voz? ¿Un narrador que lo cuenta todo? ¿O damos voz a los personajes?

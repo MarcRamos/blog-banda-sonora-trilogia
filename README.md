@@ -9,8 +9,8 @@ Blog del proyecto musical (banda sonora de metal épico) de la trilogía *El Ár
 
 ```bash
 npm install
-npm run serve   # servidor local con recarga
-npm run build   # genera _site/
+npm run serve # servidor local con recarga
+npm run build # genera _site/
 ```
 
 ## Estructura
