@@ -1,17 +1,19 @@
-﻿{
+{
     "name": "blog-banda-sonora-trilogia",
     "version": "1.0.0",
     "description": "Blog de la banda sonora (disco) de El Árbol de las Flores Negras",
     "type": "module",
     "scripts": {
-                    "build": "eleventy",
-                    "serve": "eleventy --serve",
-                    "start": "eleventy --serve"
-                },
+        "minify:css": "csso assets/css/style.css -o assets/css/style.min.css",
+        "build": "npm run minify:css && eleventy",
+        "serve": "npm run minify:css && eleventy --serve",
+        "start": "npm run minify:css && eleventy --serve"
+    },
     "devDependencies": {
-                            "@11ty/eleventy": "^3.1.6"
-                        },
+        "@11ty/eleventy": "^3.1.6",
+        "csso-cli": "^4.0.2"
+    },
     "dependencies": {
-                         "luxon": "^3.7.2"
-                     }
+        "luxon": "^3.7.2"
+    }
 }

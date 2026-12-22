@@ -6,34 +6,102 @@
     <link rel="icon" type="image/x-icon" href="./favicon_io/favicon.ico">
     <title>Blog del Disco - El Árbol de las Flores Negras</title>
     <meta name="description" content="Sigue el proceso de creación de la banda sonora de metal épico basada en la trilogía El Árbol de las Flores Negras.">
-    <script>!function(){var t=localStorage.getItem('theme-preference');if(t==='dark')document.documentElement.setAttribute('data-theme','dark');else if(t==='light')document.documentElement.setAttribute('data-theme','light');else if(window.matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.setAttribute('data-theme','dark')}();</script>
+    <meta name="theme-color" content="#0B0A0E">
     <link rel="stylesheet" href="./assets/css/style.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=optional" rel="stylesheet"></noscript>
 </head>
 <body class="blog-list-page" data-blog="disco">
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Navegación principal">
         <div class="nav-container">
             <div class="nav-links">
-                <a href="https://elmarklarfacoses.es">&#8592; Tornar a elmarklarfacoses.es</a>
+                <a href="https://elmarklarfacoses.es">&#8592; Volver a elmarklarfacoses.es</a>
             </div>
-            <button id="theme-toggle" class="theme-toggle" aria-label="Tema: Auto" title="Tema: Auto (clic para cambiar)"></button>
-            <span id="theme-label" class="theme-label">Auto</span>
         </div>
     </nav>
 
+    <header class="blog-hero">
+        <div class="blog-hero__inner">
+            <div class="blog-hero__content">
+                <p class="blog-hero__eyebrow">Diario de creación · banda sonora</p>
+                <h1 class="blog-hero__title">El Disco de la <span class="blog-hero__title-accent">Trilogía</span></h1>
+                <p class="blog-hero__lead">Metal épico, letras y el proceso de crear la banda sonora original de <em>El Árbol de las Flores Negras</em>.</p>
+                <div class="blog-hero__actions">
+                    <a class="btn-hero btn-hero--primary" href="#entradas">Leer el blog</a>
+                    <a class="btn-hero btn-hero--ghost" href="https://llibres.elmarklarfacoses.es">El mundo de la trilogía</a>
+                </div>
+            </div>
+            <div class="blog-hero__sigil" aria-hidden="true">
+                <svg viewBox="0 0 200 200" focusable="false">
+                    <circle class="sigil-ring" cx="100" cy="100" r="94"/>
+                    <circle class="sigil-ring sigil-ring--inner" cx="100" cy="100" r="62"/>
+                    <path class="sigil-star" d="M100 20 L169.3 140 L30.7 140 Z"/>
+                    <path class="sigil-star" d="M100 180 L169.3 60 L30.7 60 Z"/>
+                    <circle class="sigil-core" cx="100" cy="100" r="5"/>
+                    <circle class="sigil-core-dot" cx="100" cy="100" r="1.6"/>
+
+                    <g class="sigil-node sigil-node--voz" transform="translate(100 20)">
+                        <circle class="sigil-medallion" r="14"/>
+                        <rect class="sigil-glyph" x="-2.6" y="-8" width="5.2" height="9" rx="2.6"/>
+                        <path class="sigil-glyph" d="M-5.2 -1 a5.2 5.2 0 0 0 10.4 0 M0 4.2 V7.5 M-3.2 7.5 H3.2"/>
+                    </g>
+
+                    <g class="sigil-node sigil-node--guitarra" transform="translate(169.3 60)">
+                        <circle class="sigil-medallion" r="14"/>
+                        <path class="sigil-glyph" d="M-6 -5 Q0 -8 6 -5 Q7 2 0 7 Q-7 2 -6 -5 Z"/>
+                        <path class="sigil-glyph" d="M-2.5 -4 V2 M0 -4.6 V2.5 M2.5 -4 V2"/>
+                    </g>
+
+                    <g class="sigil-node sigil-node--bajo" transform="translate(169.3 140)">
+                        <circle class="sigil-medallion" r="14"/>
+                        <path class="sigil-glyph" d="M-8 0 H-4 V-5 H0 V5 H4 V-3 H8"/>
+                    </g>
+
+                    <g class="sigil-node sigil-node--bateria" transform="translate(100 180)">
+                        <circle class="sigil-medallion" r="14"/>
+                        <ellipse class="sigil-glyph" cx="0" cy="-3" rx="7" ry="2"/>
+                        <path class="sigil-glyph" d="M0 -1 V6 M-3.2 7 H3.2"/>
+                        <path class="sigil-glyph" d="M-8 -7 L-1.5 -3.5"/>
+                    </g>
+
+                    <g class="sigil-node sigil-node--letra" transform="translate(30.7 140)">
+                        <circle class="sigil-medallion" r="14"/>
+                        <path class="sigil-glyph" d="M-5 -8 H2 L5 -5 V8 H-5 Z"/>
+                        <path class="sigil-glyph" d="M2 -8 V-5 H5 M-2.5 -1 H2.5 M-2.5 2 H2.5 M-2.5 5 H0.5"/>
+                    </g>
+
+                    <g class="sigil-node sigil-node--produccion" transform="translate(30.7 60)">
+                        <circle class="sigil-medallion" r="14"/>
+                        <path class="sigil-glyph" d="M-5 -7 V7 M0 -7 V7 M5 -7 V7"/>
+                        <circle class="sigil-glyph" cx="-5" cy="-2" r="1.8"/>
+                        <circle class="sigil-glyph" cx="0" cy="3" r="1.8"/>
+                        <circle class="sigil-glyph" cx="5" cy="-4" r="1.8"/>
+                    </g>
+                </svg>
+            </div>
+        </div>
+        <ul class="element-legend" aria-label="Elementos sonoros del disco">
+            <li data-element="guitarra">Guitarra</li>
+            <li data-element="bajo">Bajo</li>
+            <li data-element="bateria">Batería</li>
+            <li data-element="voz">Voz</li>
+            <li data-element="letra">Letra</li>
+            <li data-element="produccion">Producción</li>
+        </ul>
+    </header>
+
     <div class="blog-layout">
-        <aside class="blog-sidebar">
-            <h2 class="sidebar-title">Navegar por el blog</h2>
+        <aside class="blog-sidebar" aria-labelledby="sidebar-title">
+            <h2 class="sidebar-title" id="sidebar-title">Navegar por el blog</h2>
             <div id="blog-nav"></div>
         </aside>
 
-        <main class="blog-main">
+        <main class="blog-main" id="entradas">
             <section class="blog-list-section">
                 <div class="container">
-                    <header>
-                        <h1 class="section-title">Disco de la Trilogía</h1>
-                        <p class="blog-description">Sigue el proceso de creación de la banda sonora original.</p>
+                    <header class="blog-list-header">
+                        <h2 class="section-title">Todas las entradas</h2>
+                        <p class="blog-description">Del proceso de composición, las letras y el estudio: cómo va tomando forma el disco.</p>
                     </header>
                     <!-- Lista dinámica de artículos -->
                     <div id="blog-list"></div>
@@ -49,7 +117,6 @@
     </footer>
 
     <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).catch(()=>{})}</script>
-    <script src="./assets/js/theme.js" defer></script>
     <script src="./assets/js/blog-data.js" defer></script>
     <script src="./assets/js/blog-manager.js" defer></script>
     <script>document.addEventListener('DOMContentLoaded',function(){var e=document.getElementById('current-year');e&&(e.textContent=new Date().getFullYear())});</script>

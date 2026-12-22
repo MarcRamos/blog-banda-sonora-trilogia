@@ -78,7 +78,7 @@ function buildSidebar(articulos, container) {
                 <ul class="nav-articles" id="${monthId}">`;
 
             monthData.articulos.forEach(art => {
-                html += `<li class="nav-article"><a href="${art.url}">${art.titulo}</a></li>`;
+                html += `<li class="nav-article"><a href="${art.url}">${escapeHtml(art.titulo)}</a></li>`;
             });
 
             html += '</ul></li>';
@@ -111,24 +111,63 @@ function buildArticleList(articulos, container) {
         return;
     }
 
+    const locale = document.documentElement.lang === 'es' ? 'es-ES' : 'ca-ES';
+
     // Ordenados por fecha descendente (ya lo están desde el script, pero por si acaso)
     const sorted = [...articulos].sort((a, b) => new Date(b.fecha) - new Date(a.fecha));
 
     let html = '';
     sorted.forEach(art => {
         const fecha = new Date(art.fecha);
-        const fechaFormateada = fecha.toLocaleDateString('es-ES', { year: 'numeric', month: 'long', day: 'numeric' });
+        const fechaFormateada = fecha.toLocaleDateString(locale, { year: 'numeric', month: 'long', day: 'numeric' });
         const resumen = art.resumen || 'Sin resumen';
+        const primaryCategory = categoriesOf(art)[0] || 'General';
+        const minuts = Number(art.minuts) > 0
+            ? `<span class="card-meta__sep" aria-hidden="true">·</span><span>${art.minuts} min de lectura</span>`
+            : '';
+        const media = art.imatge
+            ? `<a class="card-media" href="${art.url}" tabindex="-1" aria-hidden="true">
+                   <img src="${art.imatge}"${art.srcset ? ` srcset="${art.srcset}" sizes="(max-width: 640px) 100vw, 220px"` : ''} alt="" width="320" height="200" loading="lazy" decoding="async">
+               </a>`
+            : '';
         html += `
-        <article class="blog-card">
-            <header class="card-header">
-                <h3><a href="${art.url}">${art.titulo}</a></h3>
-                <time datetime="${art.fecha}">${fechaFormateada}</time>
-                <span class="card-category">${art.categoria || 'General'}</span>
-            </header>
-            <p class="card-excerpt">${resumen}</p>
-            <a href="${art.url}" class="read-more-link" aria-label="${art.titulo}">Leer más →</a>
+        <article class="blog-card${art.imatge ? ' blog-card--media' : ''}" data-category="${escapeHtml(primaryCategory)}">
+            ${media}
+            <div class="card-body">
+                <header class="card-header">
+                    <div class="card-tags">${tagsHtml(art)}</div>
+                    <h3><a href="${art.url}">${escapeHtml(art.titulo)}</a></h3>
+                    <p class="card-meta">
+                        <time datetime="${art.fecha}">${fechaFormateada}</time>
+                        ${minuts}
+                    </p>
+                </header>
+                <p class="card-excerpt">${escapeHtml(resumen)}</p>
+                <a href="${art.url}" class="read-more-link" aria-label="${escapeHtml(art.titulo)}">Leer más →</a>
+            </div>
         </article>`;
     });
     container.innerHTML = html;
+}
+
+function categoriesOf(art) {
+    return (art.categoria || 'General')
+        .split(',')
+        .map(cat => cat.trim())
+        .filter(Boolean);
+}
+
+function tagsHtml(art) {
+    return categoriesOf(art)
+        .map(cat => `<span class="tag" data-category="${escapeHtml(cat)}">${escapeHtml(cat)}</span>`)
+        .join('');
+}
+
+function escapeHtml(value) {
+    return String(value ?? '')
+        .replaceAll('&', '&amp;')
+        .replaceAll('<', '&lt;')
+        .replaceAll('>', '&gt;')
+        .replaceAll('"', '&quot;')
+        .replaceAll("'", '&#39;');
 }
