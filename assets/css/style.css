@@ -51,7 +51,7 @@ body {
     color: var(--fg);
     font-family: 'Montserrat', sans-serif;
     line-height: 1.7;
-    font-weight: 300;
+    font-weight: 400;
     transition: background-color 0.3s ease, color 0.3s ease;
 }
 
@@ -1011,6 +1011,7 @@ footer {
     color: var(--fg);
     font-family: 'Montserrat', sans-serif;
     font-size: 0.95rem;
+    font-weight: 600;
     cursor: pointer;
     transition: background 0.2s;
     text-align: left;
@@ -1038,6 +1039,7 @@ footer {
 .nav-count {
     color: var(--muted);
     font-size: 0.8rem;
+    font-weight: 400;
     margin-left: 5px;
 }
 
@@ -1052,10 +1054,12 @@ footer {
 
 .nav-article a {
     display: block;
-    padding: 4px 0;
-    color: var(--muted);
+    padding: 5px 0;
+    color: var(--ink-soft);
     text-decoration: none;
-    font-size: 0.9rem;
+    font-size: 0.95rem;
+    font-weight: 400;
+    line-height: 1.5;
     transition: color 0.2s;
 }
 
@@ -1486,19 +1490,38 @@ button:focus-visible,
 .sigil-ring {
     fill: none;
     stroke: currentColor;
-    opacity: 0.3;
+    stroke-width: 1.5;
+    opacity: 0.45;
 }
 
-.sigil-spiral {
+/* Surcos del vinilo: anillos concéntricos con opacidad alterna */
+.sigil-groove {
     fill: none;
     stroke: currentColor;
-    stroke-width: 1.2;
-    opacity: 0.65;
+    stroke-width: 0.7;
+    opacity: 0.16;
 }
 
-.sigil-core-dot {
-    fill: currentColor;
-    opacity: 0.6;
+.sigil-groove:nth-child(2n) { opacity: 0.26; }
+.sigil-groove:nth-child(5n) { opacity: 0.36; }
+
+/* Etiqueta central y eje del vinilo */
+.sigil-label-ring {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1;
+    opacity: 0.45;
+}
+
+.sigil-label {
+    fill: var(--gold);
+    opacity: 0.9;
+}
+
+.sigil-spindle {
+    fill: var(--bg);
+    stroke: var(--gold);
+    stroke-width: 1;
 }
 
 .sigil-node .sigil-medallion {
