@@ -1,0 +1,25 @@
+---
+permalink: /feed.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>El Árbol de las Flores Negras — Blog de la banda sonora</title>
+    <link>https://musica.elmarklarfacoses.es/blog/disco/</link>
+    <description>Metal épico, letras y el proceso de crear la banda sonora original de El Árbol de las Flores Negras.</description>
+    <language>es</language>
+    <atom:link href="https://musica.elmarklarfacoses.es/feed.xml" rel="self" type="application/rss+xml" />
+    {% set entries = blogData.disco | mergeBlogData(collections.articlePosts, "disco") %}
+    {% for entry in entries %}
+    <item>
+      <title>{{ entry.titulo | xmlEscape }}</title>
+      <link>https://musica.elmarklarfacoses.es{{ entry.url | xmlEscape }}</link>
+      <guid isPermaLink="true">https://musica.elmarklarfacoses.es{{ entry.url | xmlEscape }}</guid>
+      <pubDate>{{ entry.fecha | rssDate }}</pubDate>
+      <description>{{ entry.resumen | xmlEscape }}</description>
+      {% if entry.categoria %}<category>{{ entry.categoria | xmlEscape }}</category>{% endif %}
+    </item>
+    {% endfor %}
+  </channel>
+</rss>

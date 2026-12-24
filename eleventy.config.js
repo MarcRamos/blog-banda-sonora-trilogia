@@ -73,6 +73,7 @@ export default function(eleventyConfig) {
   eleventyConfig.addGlobalData("buildId", () =>
     (process.env.GITHUB_SHA || Date.now().toString(36)).slice(0, 8)
   );
+  eleventyConfig.addPassthroughCopy("CNAME");
   eleventyConfig.addPassthroughCopy("index.html");
   eleventyConfig.addPassthroughCopy("blog/**/*.html");
   eleventyConfig.ignores.add("templates/**");
@@ -87,6 +88,18 @@ export default function(eleventyConfig) {
 
   eleventyConfig.addFilter("json", (value) => JSON.stringify(value, null, 4));
   eleventyConfig.addFilter("readingMinutes", readingMinutes);
+  eleventyConfig.addFilter("xmlEscape", (value) =>
+    String(value ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&apos;")
+  );
+  eleventyConfig.addFilter("rssDate", (value) => {
+    const dt = DateTime.fromISO(String(value), { zone: "UTC" });
+    return dt.isValid ? dt.toRFC2822() : "";
+  });
 
   eleventyConfig.addFilter("mergeBlogData", (existing, posts, blog) => {
     const generated = (posts || [])
