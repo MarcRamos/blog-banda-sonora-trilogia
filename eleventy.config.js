@@ -73,7 +73,6 @@ export default function(eleventyConfig) {
   eleventyConfig.addGlobalData("buildId", () =>
     (process.env.GITHUB_SHA || Date.now().toString(36)).slice(0, 8)
   );
-  eleventyConfig.addPassthroughCopy("CNAME");
   eleventyConfig.addPassthroughCopy("index.html");
   eleventyConfig.addPassthroughCopy("blog/**/*.html");
   eleventyConfig.ignores.add("templates/**");
