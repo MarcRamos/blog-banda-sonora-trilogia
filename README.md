@@ -1,9 +1,11 @@
 # Blog Banda Sonora — El Árbol de las Flores Negras
 
-Blog del proyecto musical (banda sonora de metal épico) de la trilogía *El Árbol de las Flores Negras*.
+Blog del proyecto musical (banda sonora de metal épico) de la trilogía *El Árbol de las Flores
+Negras*.
 
 - **Dominio previsto:** `musica.elmarklarfacoses.es`
-- **Stack:** sitio estático generado con [Eleventy (11ty)](https://www.11ty.dev/), desplegable en AWS Amplify.
+- **Stack:** sitio estático generado con [Eleventy (11ty)](https://www.11ty.dev/), desplegable en
+  AWS Amplify.
 
 ## Desarrollo
 
@@ -15,7 +17,8 @@ npm run build # genera _site/
 
 ## Estructura
 
-- `articles/` — entradas del blog en Markdown (front matter: `title`, `date`, `category`, `blog: disco`)
+- `articles/` — entradas del blog en Markdown (front matter: `title`, `date`, `category`, `blog:
+  disco`)
 - `templates/` — plantillas Nunjucks/HTML
 - `index.html` — portada del blog
 - `blog/disco/` — copia de la portada en la ruta histórica
