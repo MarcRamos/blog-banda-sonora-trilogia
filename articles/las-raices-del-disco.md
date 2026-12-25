@@ -18,9 +18,9 @@ hiciera falta.
 Yo me encargaría de la letra. Mi terreno siempre ha sido la palabra, la historia, los personajes. De
 mis manos saldrían las canciones que ellos convertirían en música.
 
-![Después de un concierto de su banda Bucle en Barcelona](../../../assets/images/blog/concert-bucle.webp)
-*Después de un concierto de su banda "Bucle" en Barcelona. ¿Quizás se tocará algún tema de este
-disco en vivo alguna vez? ¡¡Ay, ojalá!!*
+![Después de un concierto de su banda Bucle en
+Barcelona](../../../assets/images/blog/concert-bucle.webp) *Después de un concierto de su banda
+"Bucle" en Barcelona. ¿Quizás se tocará algún tema de este disco en vivo alguna vez? ¡¡Ay, ojalá!!*
 
 Pronto surgió la primera gran decisión: ¿un disco para toda la trilogía o un disco por libro? La
 ambición nos empuja a lo segundo. Un proyecto por libro, tres discos, una banda sonora completa para
@@ -37,24 +37,48 @@ es de las canciones que más ganas tengo de que se grabe.
 
 ¿Quieres intentar ponerle melodía? 1, 2, 3...
 
-> Bajo los Montes Cercanos y el espléndido sol primaveral comienza la jornada el aldeano en
-> Forbbings, su ciudad.
+> Bajo los Montes Cercanos
+> y el espléndido sol primaveral
+> comienza la jornada el aldeano
+> en Forbbings, su ciudad.
 >
-> Desde el Sendero Fangoso hasta el castillo real Qué pueblo tan hermoso, vivir aquí es sensacional
+> Desde el Sendero Fangoso
+> hasta el castillo real
+> Qué pueblo tan hermoso,
+> vivir aquí es sensacional
 >
-> Voces1: No cavéis, pues no hay tesoros Voces2: ¡No cavéis! Voces1: No busquéis en cuevas o fosos
-> Voces2: ¡No busquéis! pues la verdadera fortuna no reside en la negrura está en nuestros corazones
-> ¡No hay apuesta más segura! ¡No hay apuesta más segura!
+> Voces1: No cavéis, pues no hay tesoros
+> Voces2: ¡No cavéis!
+> Voces1: No busquéis en cuevas o fosos
+> Voces2: ¡No busquéis!
+> pues la verdadera fortuna
+> no reside en la negrura
+> está en nuestros corazones
+> ¡No hay apuesta más segura!
+> ¡No hay apuesta más segura!
 >
-> Los colores vespertinos anuncian a viva voz ¡Aldeano saca el vino! Pues la jornada ya terminó
+> Los colores vespertinos
+> anuncian a viva voz
+> ¡Aldeano saca el vino!
+> Pues la jornada ya terminó
 >
-> La luna envuelve el día con su manto mientras la oscuridad va aumentando
+> La luna envuelve el día
+> con su manto
+> mientras la oscuridad
+> va aumentando
 >
-> Voces1: No cavéis, pues no hay tesoros Voces2: ¡No cavéis! Voces1: No busquéis en cuevas o fosos
-> Voces2: ¡No busquéis! pues la verdadera fortuna no reside en la negrura está en nuestros corazones
-> ¡No hay apuesta más segura! ¡No hay apuesta más segura!
+> Voces1: No cavéis, pues no hay tesoros
+> Voces2: ¡No cavéis!
+> Voces1: No busquéis en cuevas o fosos
+> Voces2: ¡No busquéis!
+> pues la verdadera fortuna
+> no reside en la negrura
+> está en nuestros corazones
+> ¡No hay apuesta más segura!
+> ¡No hay apuesta más segura!
 >
-> Forbbings enciende sus candiles y ya se ha acabado este canto
+> Forbbings enciende sus candiles
+> y ya se ha acabado este canto
 
 Y entonces llegó otra pregunta, quizá la más interesante: ¿quién canta? ¿Siempre la misma voz? ¿Un
 narrador que lo cuenta todo? ¿O damos voz a los personajes?
@@ -73,5 +97,6 @@ historia de los dos reyes hermanos y un canto melancólico y desesperanzado del 
 Sin ataduras. Sin miedo a experimentar. Porque si algo tengo claro es que este proyecto merece ser
 tan grande como la historia que lo inspira.
 
-![Logo del estudio y el blog en el estudio de grabación](../../../assets/images/blog/screens-logo-blog.webp)
-*Logo del estudio y mi blog en el estudio de grabación.*
+![Logo del estudio y el blog en el estudio de
+grabación](../../../assets/images/blog/screens-logo-blog.webp) *Logo del estudio y mi blog en el
+estudio de grabación.*
